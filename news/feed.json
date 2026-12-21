@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T05:00:33.036091+00:00",
-  "count": 110,
+  "updated": "2026-12-21T14:48:01.229312+00:00",
+  "count": 111,
   "newest_item": "2026-11-29T08:00:00+00:00",
   "items": [
     {
@@ -32,12 +32,6 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOXzdlREpHZ043YWdHelBZUlVtUGQyOTlldGxXRU0tdEJXLXBuS240eTkwTlRjRGh2ZThGTTQ0NHprQ3BFWTdhenFRUGlJNFBWdVpKTkVWeHd4aFI0OWUtR3BuWVNKMlZrSks2bV9jQ2RveXBPXy11YUt6d2RmQWVtSUxhTHotQ2ZidUZzZ1dITW53dWFnVmM4TUlYbXpuOHZqVWxWZA?oc=5",
       "pubDate": "Mon, 02 Nov 2026 12:08:51 GMT",
       "source": "Sterea News"
-    },
-    {
-      "title": "Κύπελλο Βοιωτίας: Τα αποτελέσματα του Σαββάτου - permissos.gr",
-      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPd3FYcG54VFhMUG9XM3c0ejRKQVFqS2RzUXNqRmI3UTBub0pFRDVob2Z0YWQ3ZlZMcHJaZG5oS1NsRjBuX0E3SEZNbXNCU0tsSkhYeTBPdmpsYVhGMUJXTUV3T3RqWDhNaVp6RmRJcDlkYnhCLVFCdm16WjRVcVVIeGNXSjg1T3ZkX0U0d2xOdERXcWx3MldiYk9HRmxGUnNWcHhCZzZyY2V4VjJlTkIzYUFrR2pvc2p2a0FfSUEyMTVxU0tqaXBXajlFRTI5MlVFRDZ1MGxMdEd5bmRwT0RiWGR2Sk5pYW5xZVRNaVZKdXM5ZDlheU0yeG1WTHc3QmV6WXRHSXNHZUV5ZEJ4T1hPYkVCNVdpbHVnVENVd0gyQlFLX3I5YlFtaEFWQkxLLWVuQzJZS3pFYzN6RjZWckdGQmhBcmNTYmI0aW9seG44bDZoWjJSNEZ3WGhzakZ5aWxTZGN4SURDV016ck5aNkZYNGxSQQ?oc=5",
-      "pubDate": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "source": "permissos.gr"
     },
     {
       "title": "Βοιωτία: Δημοτική Κοινότητα ζητά να αλλάξει Δήμο – Ποιοι είπαν «ναι» - Aftodioikisi.gr",
@@ -154,6 +148,12 @@
       "source": "ENIKOS"
     },
     {
+      "title": "Πυρκαγιά στο Ακραίφνιο Βοιωτίας: Ιδιοκτήτες κτηνοτροφικών μονάδων μιλούν στον ΑΝΤ1 - Στάχτη οι κόποι τους - ANT1 TV",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTmxUTzhBVDZMNFY4V3pmeWR4OFdBaFB6VVd3cEpHX1JOZmhiTFZVZnY4d0NiU3pSalVuNXM0ZWlpMjlxbDRfS0RzS3pIUkkwT01RamcwS2p2aEIwb2hrNDdHTnUzc3JjeEE2cmpKR2pHeDJreTRpY191R2U0aktXcXYzMm5zQzRVRC1GMUc5YmNGeEdxUnFfcXAwY3JvZHBiYVQyUk9UWTUtOFE1Mk5MRk85VF9lRDBNb3JMLTEwWmJCclM0NDBsSldPTWxWTlZTMGFQSUtTejRTYmNQSE5NWkYyY2ZMQQ?oc=5",
+      "pubDate": "Tue, 23 Jun 2026 07:00:00 GMT",
+      "source": "ANT1 TV"
+    },
+    {
       "title": "Καταστροφές σε καλλιέργειες και νεκρά ζώα από την πυρκαγιά στο Ακραίφνιο - permissos.gr",
       "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNcUdveTVfNWpFV2l0bWt6WURkeENlbmIxQS1NeHV3dl9zNk40MHh1YXdjenZ5TGRqZ3ZWS0V6TmlxSEF2MDhEbC1vRGQ2bkFpWW84VnFMSEUtMDZTV1dsTkpTa1NWNGVQdW1mVl91RmExZF9qZmNqTTRtYUJzQkpaLWU0OVRmckwyNXE5MloyclZIam9ld2J6eFhsVTFUV294dms4azcxWU9hc0FzeGRCeVU5dEpVZTFUa0R6Ym1CeXliNHlzTElwUUlDN1ZuT0lOc0NSWjlBeGhjQjd3N05lUDZ0ZVRTZm41WXFnb2FlcFRONVQzRkZlTC1mUFpta3ktRGZBZHNwUk1MQl9TYUxWWDZMcERPc205TGp0aTNqcUtINDJ5VEhkSnJfNUJzRDRqak1VZi1uYkVqSEdVYnJacFp4LThjdWE3c21fR0JEWVpUX0dHOHViekd3emd4ZHZja0prWWVkOW1hcEpBdGp3NjZn?oc=5",
       "pubDate": "Tue, 23 Jun 2026 07:00:00 GMT",
@@ -178,8 +178,8 @@
       "source": "LiFO"
     },
     {
-      "title": "Σε ύφεση η πυρκαγιά που ξέσπασε στο Ακραίφνιο Βοιωτίας - kathimerini",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbWpsSE16VjlLMWNWVnpKYmhPQmxaN212d1Q0clBSMkM1UW12clBCZVg3djVMWm1pd1YtNU1XMUFRSi1leXdnWnQyck5oLUlRalRVTkJOT3NyQTBmVFFVb0NMTnROVnh0TWJtdWM0Vk5Vb2VYa3JRa2RISkFoS1d5STR5eHRoTURXOGtuMG1hNjljanZHMU9BSUJJS0pkeGgwdVE?oc=5",
+      "title": "Φωτιά στο Ακραίφνιο Βοιωτίας – Ανοιξε η εθνική οδός - kathimerini",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHloeE1wM0pwREFESmtHUmNKb3F4ZmJMeEJvR0JrTjRXZWM0Wk1oV293SFZYWU82MWJ3M0FIZy1nREFIbkhkUEFpQkh0UFNCVE9iTlNrWmpEWkIxWWg4M1M5bDRfdWJONkJhVFdDS3dOVUNnQU1sQ1B5OVozLW5TSDNrR1ppOWFRMExhdllSMFF3eVMyTlFnaHBtUG1HV3ZSeEtSSWh3?oc=5",
       "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
       "source": "kathimerini"
     },
@@ -220,12 +220,6 @@
       "source": "iefimerida.gr"
     },
     {
-      "title": "Φωτιά στη Βοιωτία: Μάχη με τις φλόγες στο Ακραίφνιο - Έκλεισε η εθνική Αθηνών-Λαμίας - Documento - Documento",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcm1EejBOdUFoek9wZEpKNXdrVVV1SnNhbVpCU1hVUURkd1VHMFpNUno2Smpjd0hTbkRXNUM0aWFSVG05cTRuSkdSenh1V2U3bnVTZUIxZkNIVWZITkVETzlQdmQ2SjQwZVdUZTA3WXdIMUQzd0JTemhZZC1jbHFfNHFkaWpoUGZHakMwYXpRRVc3WUxIUDhkNEJyb0FHWUlzbzdkVE1PcC0wSEtab3RjVnMtV0VUR2PSAbwBQVVfeXFMUEZMNHRJamd3MDhPNVhDSGdsZXdYU0F5VGJQYVBCYU45ckVyRUR6eWhVRXgtVm13TERkdmh0d2JSNnpBaWxPTGFfd3JlOTRTd2c5bHN6MU80LTBSNy12ZXNSd0lRWlgzOU94R3lGWkRoOEVaUkU1Mm9BSDNldm94V3pVTjFDbzI3OUdlYW9wYVBjaW1UOVV5aWtyXzBhRTR5OVpQUHh3MlNtVjhJNjBQbXFETENvYjZoR2I5UDQ?oc=5",
-      "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
-      "source": "Documento"
-    },
-    {
       "title": "Φωτιά τώρα και στο Ακραίφνιο Βοιωτίας - Επιχειρούν 8 εναέρια, ήχησε 112 - Dnews",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGhDY29Wc1phRHRDQTloejBfZWNmc3pPc2paYXNPanZDQ2RoQ3k4N3NmT3NkcE5IVTJvVm9vemkyLUtReVpHNVFPTU9mS01UeUpMU2FpZ29qOVpVYnk1c1d2Nnp3eFVvcjd0cU9xcUNlcVhnTks3NjFYZndwYWpGcnFJMk5SS0l3RnFjaXlxM2VRSWJBWnJXT1dGeVhyYzhUdUlFTW05LW9CWjFtUUtWS3d3?oc=5",
       "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
@@ -256,10 +250,10 @@
       "source": "ProtoThema"
     },
     {
-      "title": "Φωτιά στο Ακραίφνιο Βοιωτίας – Ανοιξε η εθνική οδός - kathimerini",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHloeE1wM0pwREFESmtHUmNKb3F4ZmJMeEJvR0JrTjRXZWM0Wk1oV293SFZYWU82MWJ3M0FIZy1nREFIbkhkUEFpQkh0UFNCVE9iTlNrWmpEWkIxWWg4M1M5bDRfdWJONkJhVFdDS3dOVUNnQU1sQ1B5OVozLW5TSDNrR1ppOWFRMExhdllSMFF3eVMyTlFnaHBtUG1HV3ZSeEtSSWh3?oc=5",
+      "title": "Πυρκαγιά σε δασική έκταση στο Ακραίφνιο Βοιωτίας - Mήνυμα του 112 - Sofokleousin.gr",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkVuZWNTZG5qdDVrYVJlWnBqck9FVlZ5YTNJUTlmbXJUS19HS0ZxU1czUTYyWkJIVTFDcWhRM0JYc0hhSHZFdE5VTzlzanpMNDViQzBtVkw3enBHdWpPTUFvWkIyRFBOTVBhV205VDg1VkhLUGN0S0F5YXJzbGVjX3IydG0xeXI2QjRNc3BNWDZpbWNqckViOTVEMV9TV09mR29WUjh0THVRMU1tbk1PNNIBtgFBVV95cUxOSWhtOVJpdmJjOGJyUEtEMXpNR0o2OFd1LXdFcTVlUUhkV1NjMnczRjE5cDgzRC00a1duVUdSTlZwNTc2Yzc4X0d1OHdpNW9GQ3ZESlN3Q3dMTDVMdGlsZE9yNTl5YmE1a2U4MnFvU3BOeVg5WXFrSDdEWDVJMFNQRG95cTFiQzNlUjczLUp2aXcwNk5kS000aG9oMGMwR0dEVENmQXBXbGZZeGJxckVKbzBkTlJ0QQ?oc=5",
       "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
-      "source": "kathimerini"
+      "source": "Sofokleousin.gr"
     },
     {
       "title": "Σε ύφεση η φωτιά στο Ακραίφνιο – Άνοιξε η εθνική οδός Αθηνών – Λαμίας - In.gr",
@@ -280,16 +274,22 @@
       "source": "newmoney"
     },
     {
-      "title": "Πυρκαγιά σε δασική έκταση στο Ακραίφνιο Βοιωτίας - Mήνυμα του 112 - Sofokleousin.gr",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkVuZWNTZG5qdDVrYVJlWnBqck9FVlZ5YTNJUTlmbXJUS19HS0ZxU1czUTYyWkJIVTFDcWhRM0JYc0hhSHZFdE5VTzlzanpMNDViQzBtVkw3enBHdWpPTUFvWkIyRFBOTVBhV205VDg1VkhLUGN0S0F5YXJzbGVjX3IydG0xeXI2QjRNc3BNWDZpbWNqckViOTVEMV9TV09mR29WUjh0THVRMU1tbk1PNNIBtgFBVV95cUxOSWhtOVJpdmJjOGJyUEtEMXpNR0o2OFd1LXdFcTVlUUhkV1NjMnczRjE5cDgzRC00a1duVUdSTlZwNTc2Yzc4X0d1OHdpNW9GQ3ZESlN3Q3dMTDVMdGlsZE9yNTl5YmE1a2U4MnFvU3BOeVg5WXFrSDdEWDVJMFNQRG95cTFiQzNlUjczLUp2aXcwNk5kS000aG9oMGMwR0dEVENmQXBXbGZZeGJxckVKbzBkTlJ0QQ?oc=5",
+      "title": "Φωτιά στη Βοιωτία: Μάχη με τις φλόγες στο Ακραίφνιο - Έκλεισε η εθνική Αθηνών-Λαμίας - Documento - Documento",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcm1EejBOdUFoek9wZEpKNXdrVVV1SnNhbVpCU1hVUURkd1VHMFpNUno2Smpjd0hTbkRXNUM0aWFSVG05cTRuSkdSenh1V2U3bnVTZUIxZkNIVWZITkVETzlQdmQ2SjQwZVdUZTA3WXdIMUQzd0JTemhZZC1jbHFfNHFkaWpoUGZHakMwYXpRRVc3WUxIUDhkNEJyb0FHWUlzbzdkVE1PcC0wSEtab3RjVnMtV0VUR2PSAbwBQVVfeXFMUEZMNHRJamd3MDhPNVhDSGdsZXdYU0F5VGJQYVBCYU45ckVyRUR6eWhVRXgtVm13TERkdmh0d2JSNnpBaWxPTGFfd3JlOTRTd2c5bHN6MU80LTBSNy12ZXNSd0lRWlgzOU94R3lGWkRoOEVaUkU1Mm9BSDNldm94V3pVTjFDbzI3OUdlYW9wYVBjaW1UOVV5aWtyXzBhRTR5OVpQUHh3MlNtVjhJNjBQbXFETENvYjZoR2I5UDQ?oc=5",
       "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
-      "source": "Sofokleousin.gr"
+      "source": "Documento"
     },
     {
       "title": "Βίντεο: Έκλεισε η ΕΟ Αθηνών – Λαμίας από την φωτιά στο Ακραίφνιο Βοιωτίας - Alpha Tv",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGaUdmWGxSeE5JWFk0WU9FRkRTZFBzM0pDaFB6cnhoeXd0d2tLaEgyenk3TU92elZQUTdVc2Y4WC1XYU1yNGpGVFlGcEYyM2VGWDdKQi1DS1hHMmV4eUhubmRneW0xeC1NWlc4bzVjWDhaQQ?oc=5",
       "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
       "source": "Alpha Tv"
+    },
+    {
+      "title": "Μεγάλη φωτιά στο Ακραίφνιο Βοιωτίας, έκλεισε η Αθηνών - Λαμίας - Open TV",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONmNVZmY0cTNjR21QQkFxTm9zN1NWOWJLbmZrVXZkSDJGTFdYSG5JRFB5VTYzYUh3cWpDWUxHRlpVeGFFRDBlakhBd3lVLXdHSVdQTFdsV01EVkg4SmNvcE1BZ1ZtVzJjcTVmaWF6cGlVQkdrMEVnOHZlODZKcUlNbEdpSEFFdTJEcUFZb0psMVE?oc=5",
+      "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
+      "source": "Open TV"
     },
     {
       "title": "Ανεξέλεγκτη η φωτιά στο Ακραίφνιο Βοιωτίας: Μάχη με τον χρόνο δίνουν τα εναέρια μέσα - Newsbeast",
@@ -334,16 +334,16 @@
       "source": "902"
     },
     {
-      "title": "Μεγάλη φωτιά στο Ακραίφνιο Βοιωτίας: Άνοιξε ξανά η Εθνική Οδός Αθηνών – Λαμίας - POPAGANDA",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUh1MjllZFkxZEJrUnhpemFLdHF4QVRkVmJQcmdvWHhQcXJ1b3pPaThlVG1uV3dENXVfVkQ1dnhvUW90QkJmeG1DYmo0QzVsWlNWd0NrWjZWRmZ5VUJSSnNFa1V5WDFBMm1DUzA5aWw4Y09wZ1FySk9iRHlVanhCZEtzaTA0QzA?oc=5",
-      "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
-      "source": "POPAGANDA"
-    },
-    {
       "title": "Συγκλονιστικό βίντεο με αυτοκίνητα να περνάνε μέσα από τις φλόγες στην εθνική οδό στο Ακραίφνιο Βοιωτίας - ΤΑ ΝΕΑ",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOER1eWV2U1ZDT0RLclR0RW9rOUZKNkdGRHpjVTh4TEM4eVdobll5QUFKNHpPUWliNUZmdVNRZTkyeVh2QWEyV1JheEktd0QwZ3QxRm9RV2lZalh4Wjh0dTZFNnBlSllUOGZSV2Zkb0pNR1dqM243TDhuV1piSnp2TXVFOWw4Mk9Bb3RmbGpYU1FKOFAxdVdDc3NFa0J0SUJLenhFOVpJZTVqSGF1Q1F6WFFDVG55bm9PdzNXVUJPNXpCZEZqRzlxSUlB?oc=5",
       "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
       "source": "ΤΑ ΝΕΑ"
+    },
+    {
+      "title": "Μεγάλη φωτιά στο Ακραίφνιο Βοιωτίας: Άνοιξε ξανά η Εθνική Οδός Αθηνών – Λαμίας - POPAGANDA",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUh1MjllZFkxZEJrUnhpemFLdHF4QVRkVmJQcmdvWHhQcXJ1b3pPaThlVG1uV3dENXVfVkQ1dnhvUW90QkJmeG1DYmo0QzVsWlNWd0NrWjZWRmZ5VUJSSnNFa1V5WDFBMm1DUzA5aWw4Y09wZ1FySk9iRHlVanhCZEtzaTA0QzA?oc=5",
+      "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
+      "source": "POPAGANDA"
     },
     {
       "title": "Συνεχίζεται η μάχη με τις φλόγες στο Ακραιφνίο Βοιωτίας: Άνοιξε η Αθηνών - Λαμίας και στα δύο ρεύματα - Athens Voice",
@@ -404,6 +404,12 @@
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWWFndkhCMTRvQzYzakJUcXJnX3M1Mkc5MUI0V3hSTlFmcXp6S3hEaGlWdWNsVC1Hc0NkMnFtcVp6ZHFaQkFsYUFkLXJQVnpuZE9FZ2lVUWpOcWMwWnJWQWRLci1pc0dpZ3dXdDVKd3NtU0w1b0tYVjV1QTcxZG5EN2w3b2lnYnVYdGhnZUp1NFpGdnlza2N3Y2FXS3hJUHVfbUREV2RtSTZhZTdxTzRTUTRDbWNNMGRiSTdtRTZ4RkI5enhRUU1ibVFIeC1URVBiZ211VFB4RVFfWDZYQ3g4VmpHT0hxUVAzYTdzcFM4T1ZpYnlsMVdv?oc=5",
       "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
       "source": "Dnews"
+    },
+    {
+      "title": "Καλύτερη η εικόνα της πυρκαγιάς στο Άκραιφνο Βοιωτίας - Αποκαταστάθηκε η κυκλοφορία στην εθνική οδό [βίντεο] - Η Εφημερίδα των Συντακτών",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS0o0NEQ2Yy1OT1RTLWNPdVNYVzA2X0ZQUjlObnc1QWhUMldhTS1BbEp4aXFYWlVGdHR2b09fQUk0UU9UcU5zOElIeFdGREFDYS1fdy1QRXVaX19EeEJzSlE3cDRVTzV6WUJUMEJoX0JKdEU3R3NFcmphRDk0WE16eE8teUxScjE1MDJXUEl0bnJzWFc3OGlIVk9UT2xGd1dJY0xoakhIOU16cEdMYjYzbFd1dHVfcVFiazV5TGE3VnFJN1ZxUlZqeDloRmZfckU?oc=5",
+      "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
+      "source": "Η Εφημερίδα των Συντακτών"
     },
     {
       "title": "Φωτιά τώρα και στον Έβρο - Στη «μάχη» 5 αεροσκάφη - Dnews",
